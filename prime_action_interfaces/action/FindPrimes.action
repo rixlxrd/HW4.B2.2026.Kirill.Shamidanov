@@ -1,0 +1,6 @@
+int64 target_number
+---
+int64[] primes
+---
+int64 current_prime
+int64 current_sum
